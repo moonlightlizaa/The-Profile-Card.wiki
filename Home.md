@@ -1,1 +1,1 @@
-Welcome to the your-tribe-for-life-profile-card wiki!
+# Your Tribe for Life Profile Card 💗
