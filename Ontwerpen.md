@@ -14,4 +14,6 @@ Ik heb een ontwerp gemaakt in Figma! Het ontwerp is ook responsive, dus dit maak
 
 Omdat ik de content van mijn ontwerp ook in Prismic moet zetten, heb ik in Figma comments toegevoegd met de namen van mijn fields en de namen die ik mijn slices ga geven in Slice Machine. Je zou dit het best kunnen bekijken in het Figma bestand zelf. 
 
+Dit is eigenlijk een soort breakdown van hoe ik alle fields in Prismic ga noemen en opbouw. 
+
 <img width="1400" alt="Screenshot 2023-09-15 at 3 06 48 PM" src="https://github.com/moonlightlizaa/your-tribe-for-life-profile-card/assets/106411511/bc159c66-8299-4420-98ff-5ce2c5c8a8af">
