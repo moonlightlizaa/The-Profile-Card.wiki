@@ -1,6 +1,6 @@
 # Bouwen
 
-Ik leg hier stap voor stap uit hoe slice machine werkt.
+Ik leg hier stap voor stap uit hoe slice machine werkt en hoe het werkt om met slices te werken!
 
 ---
 
